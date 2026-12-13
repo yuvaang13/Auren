@@ -989,6 +989,20 @@ executable shell script) to the app block list, spawns it, confirms the daemon
 kills it within ~1 s, and removes the entry. It refuses to run unless Protection
 is ON, and it never touches a real application.
 
+## Building installers
+
+```bash
+npm run dist:mac     # auren-<version>-arm64.dmg + x64
+npm run dist:win     # auren-<version>-setup.exe (NSIS installer) + -portable.exe
+npm run dist:win:dir # unpacked win-unpacked/ dir, no installer (fast check)
+```
+
+`dist:win` builds the same `.exe` files locally (electron-builder 26 cross-builds
+from macOS/Linux — no Wine needed), and every push to `main` runs the
+`build-windows` job in `.github/workflows/ci.yml`, which publishes both files as
+the `auren-windows` artifact; a `v*` tag attaches them to the GitHub Release too.
+See `docs/INSTALL_UNSIGNED.md` for the SmartScreen prompt.
+
 ## FAQ
 
 **How do I connect an AI agent to Auren?**

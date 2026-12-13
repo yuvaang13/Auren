@@ -2,6 +2,11 @@
 
 All notable changes to Auren are documented here. Format follows Keep a Changelog and SemVer. This project is currently **Public Beta** (`0.5.x`).
 
+## [Unreleased]
+
+### Added
+- **Windows installers built in CI:** the `build-windows` job in `.github/workflows/ci.yml` builds `auren-<version>-setup.exe` (per-machine NSIS) and `auren-<version>-portable.exe` on every push, uploads them as the `auren-windows` artifact, and attaches both to the GitHub Release on `v*` tags. Portable artifact name is now hyphenated (`auren-<version>-portable.exe`, was `auren <version>.exe`).
+
 ## [0.5.0] — 2026-09-29 — Local Agent Detection
 
 ### Added

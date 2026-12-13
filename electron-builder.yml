@@ -51,6 +51,11 @@ nsis:
   shortcutName: auren
   artifactName: ${productName}-${version}-setup.${ext}
 
+# Default portable name is `${productName} ${version}.${ext}` (spaces) —
+# hyphenate so both Windows artifacts are shell/script friendly.
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}
+
 dmg:
   # Per-arch names so x64 + arm64 builds never collide on one filename.
   artifactName: ${productName}-${version}-${arch}.${ext}

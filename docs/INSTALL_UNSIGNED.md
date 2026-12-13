@@ -24,12 +24,12 @@ Verify daemon: `sudo bash scripts/check-ports.sh` (port 53 + 42792). Check `npm 
 
 **Symptom:** `Windows protected your PC — Unknown publisher`.
 
-**Beta builds ship as a portable `.zip`** (`auren-<version>-win-portable.zip`):
-1. Unzip and run `auren.exe`.
+**Beta builds ship as a portable `.exe`** (`auren-<version>-portable.exe`, no installer):
+1. Download and run it directly.
 2. If SmartScreen blocks it, click `More info → Run anyway`.
 3. On first toggle ON, allow the UAC elevation once to register the `AurenGuardrailDaemon` Scheduled Task. Win Firewall rules are group `Auren`.
 
-A per-machine NSIS installer (`auren-<version>-setup.exe`, see `nsis.perMachine` in `electron-builder.yml`) is built from a Windows runner / release job — if the current GitHub Release has no `-setup.exe` yet, use the portable `.zip` above.
+A per-machine NSIS installer (`auren-<version>-setup.exe`, see `nsis.perMachine` in `electron-builder.yml`) is built by the `build-windows` job in `.github/workflows/ci.yml` on every push: download it from that run's `auren-windows` artifact, or from the GitHub Release when a `v*` tag is pushed (both `.exe` files are attached automatically).
 
 Verify: `Get-NetFirewallRule -Group Auren` and `npm run e2e:check:win`.
 

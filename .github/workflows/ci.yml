@@ -3,7 +3,13 @@ name: CI
 on:
   push:
     branches: [main]
+    tags: ['v*']
   pull_request:
+
+# The test job needs read-only; the Windows build job additionally attaches
+# installers to a GitHub Release on tag pushes.
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -39,3 +45,51 @@ jobs:
 
       - name: Dry-run packaging (no sign/publish, just buildability)
         run: npx electron-builder --dir --publish never
+
+  # The real Windows installers. The test job above only does a `--dir`
+  # dry-run (unpacked app, no .exe), so this is what actually produces
+  # `auren-<version>-setup.exe` (per-machine NSIS) and
+  # `auren-<version>-portable.exe` (no-install run-anywhere).
+  build-windows:
+    name: build windows (.exe)
+    runs-on: windows-latest
+    # Packaging is already dry-run on PRs; ship the installers only for
+    # pushes (main) and version tags, where the artifacts are wanted.
+    if: github.event_name == 'push'
+    permissions:
+      contents: write # gh release upload on tag pushes
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # --ignore-scripts skips the Electron binary download (not needed:
+      # electron-builder fetches its own copy for packaging). The icons in
+      # build/ are committed, so `npm run icon` is skipped too.
+      - name: Install dev dependencies
+        run: npm install --ignore-scripts
+
+      - name: Build Windows installers (NSIS setup + portable .exe)
+        run: npx electron-builder --win --publish never
+
+      - name: Upload .exe artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: auren-windows
+          path: release/*.exe
+          if-no-files-found: error
+
+      # Version tags (`v1.2.3`) get the .exe files on the GitHub Release,
+      # so docs/INSTALL_UNSIGNED.md's `-setup.exe` link is never dangling.
+      - name: Attach .exe to the GitHub Release (tags only)
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            || gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes --title "$GITHUB_REF_NAME"
+          gh release upload "$GITHUB_REF_NAME" release/*.exe --clobber --repo "$GITHUB_REPOSITORY"
