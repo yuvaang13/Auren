@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T20:11:46Z",
+  "title": "Design System: Auren",
+  "extensions": {
+    "colorMeta": {
+      "pine": {
+        "role": "primary",
+        "displayName": "Deep Pine Signal",
+        "description": "The one affirmative accent: primary switch, primary buttons, active nav icon, and allowed/active states.",
+        "tonalRamp": [
+          "oklch(16% 0.024 166)",
+          "oklch(28% 0.063 166)",
+          "oklch(40% 0.087 166)",
+          "oklch(52% 0.098 166)",
+          "oklch(64% 0.094 166)",
+          "oklch(76% 0.077 166)",
+          "oklch(87% 0.048 166)",
+          "oklch(95% 0.020 166)"
+        ]
+      },
+      "pine-hover": {
+        "role": "primary",
+        "displayName": "Pressed Pine",
+        "description": "Hover darkening for primary buttons and underlined pine links.",
+        "tonalRamp": [
+          "oklch(16% 0.020 167)",
+          "oklch(28% 0.053 167)",
+          "oklch(40% 0.074 167)",
+          "oklch(52% 0.083 167)",
+          "oklch(64% 0.080 167)",
+          "oklch(76% 0.065 167)",
+          "oklch(87% 0.041 167)",
+          "oklch(95% 0.017 167)"
+        ]
+      },
+      "pine-tint": {
+        "role": "primary",
+        "displayName": "Pine Wash",
+        "description": "Quiet fill for the engaged seal mark, cooldown strip, success alerts, and extension-tinted chips.",
+        "tonalRamp": [
+          "oklch(16% 0.003 165)",
+          "oklch(28% 0.008 165)",
+          "oklch(40% 0.011 165)",
+          "oklch(52% 0.012 165)",
+          "oklch(64% 0.012 165)",
+          "oklch(76% 0.010 165)",
+          "oklch(87% 0.006 165)",
+          "oklch(95% 0.003 165)"
+        ]
+      },
+      "pine-line": {
+        "role": "primary",
+        "displayName": "Pine Hairline",
+        "description": "Border of the engaged seal, cooldown strip, success alerts, and extension chips.",
+        "tonalRamp": [
+          "oklch(16% 0.007 167)",
+          "oklch(28% 0.019 167)",
+          "oklch(40% 0.027 167)",
+          "oklch(52% 0.030 167)",
+          "oklch(64% 0.029 167)",
+          "oklch(76% 0.024 167)",
+          "oklch(87% 0.015 167)",
+          "oklch(95% 0.006 167)"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Degraded Amber",
+        "description": "Status text and icon for degraded enforcement; never decorative.",
+        "tonalRamp": [
+          "oklch(16% 0.026 70)",
+          "oklch(28% 0.069 70)",
+          "oklch(40% 0.096 70)",
+          "oklch(52% 0.108 70)",
+          "oklch(64% 0.104 70)",
+          "oklch(76% 0.085 70)",
+          "oklch(87% 0.053 70)",
+          "oklch(95% 0.022 70)"
+        ]
+      },
+      "amber-tint": {
+        "role": "secondary",
+        "displayName": "Amber Wash",
+        "description": "Background of degraded banners, inline notes, and sensitive-directory chips.",
+        "tonalRamp": [
+          "oklch(16% 0.005 89)",
+          "oklch(28% 0.013 89)",
+          "oklch(40% 0.018 89)",
+          "oklch(52% 0.021 89)",
+          "oklch(64% 0.020 89)",
+          "oklch(76% 0.016 89)",
+          "oklch(87% 0.010 89)",
+          "oklch(95% 0.004 89)"
+        ]
+      },
+      "amber-line": {
+        "role": "secondary",
+        "displayName": "Amber Hairline",
+        "description": "Border of amber surfaces and the degraded diagnostic reason box.",
+        "tonalRamp": [
+          "oklch(16% 0.013 86)",
+          "oklch(28% 0.034 86)",
+          "oklch(40% 0.048 86)",
+          "oklch(52% 0.054 86)",
+          "oklch(64% 0.052 86)",
+          "oklch(76% 0.042 86)",
+          "oklch(87% 0.026 86)",
+          "oklch(95% 0.011 86)"
+        ]
+      },
+      "crimson": {
+        "role": "tertiary",
+        "displayName": "Blocked Crimson",
+        "description": "Status text and marker for blocked events, denied checks, errors, and remove-button hover.",
+        "tonalRamp": [
+          "oklch(16% 0.044 30)",
+          "oklch(28% 0.116 30)",
+          "oklch(40% 0.162 30)",
+          "oklch(52% 0.181 30)",
+          "oklch(64% 0.175 30)",
+          "oklch(76% 0.142 30)",
+          "oklch(87% 0.089 30)",
+          "oklch(95% 0.037 30)"
+        ]
+      },
+      "crimson-tint": {
+        "role": "tertiary",
+        "displayName": "Crimson Wash",
+        "description": "Background of error notes, settings warnings, and destructive hover targets.",
+        "tonalRamp": [
+          "oklch(16% 0.003 24)",
+          "oklch(28% 0.008 24)",
+          "oklch(40% 0.011 24)",
+          "oklch(52% 0.012 24)",
+          "oklch(64% 0.011 24)",
+          "oklch(76% 0.009 24)",
+          "oklch(87% 0.006 24)",
+          "oklch(95% 0.002 24)"
+        ]
+      },
+      "crimson-line": {
+        "role": "tertiary",
+        "displayName": "Crimson Hairline",
+        "description": "Border of error and warning surfaces.",
+        "tonalRamp": [
+          "oklch(16% 0.010 24)",
+          "oklch(28% 0.026 24)",
+          "oklch(40% 0.036 24)",
+          "oklch(52% 0.041 24)",
+          "oklch(64% 0.039 24)",
+          "oklch(76% 0.032 24)",
+          "oklch(87% 0.020 24)",
+          "oklch(95% 0.008 24)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Warm Paper Ground",
+        "description": "Window background and sticky topbar; the field beneath white surfaces.",
+        "tonalRamp": [
+          "oklch(16% 0.001 122)",
+          "oklch(28% 0.003 122)",
+          "oklch(40% 0.004 122)",
+          "oklch(52% 0.004 122)",
+          "oklch(64% 0.004 122)",
+          "oklch(76% 0.003 122)",
+          "oklch(87% 0.002 122)",
+          "oklch(95% 0.001 122)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Sidebar Parchment",
+        "description": "Persistent left navigation rail, one tonal step darker than the ground.",
+        "tonalRamp": [
+          "oklch(16% 0.001 129)",
+          "oklch(28% 0.004 129)",
+          "oklch(40% 0.005 129)",
+          "oklch(52% 0.006 129)",
+          "oklch(64% 0.005 129)",
+          "oklch(76% 0.004 129)",
+          "oklch(87% 0.003 129)",
+          "oklch(95% 0.001 129)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Instrument White",
+        "description": "Active nav item, Protection seal, and working sections.",
+        "tonalRamp": [
+          "oklch(16% 0.001 90)",
+          "oklch(28% 0.003 90)",
+          "oklch(40% 0.004 90)",
+          "oklch(52% 0.004 90)",
+          "oklch(64% 0.004 90)",
+          "oklch(76% 0.003 90)",
+          "oklch(87% 0.002 90)",
+          "oklch(95% 0.001 90)"
+        ]
+      },
+      "surface-quiet": {
+        "role": "neutral",
+        "displayName": "Quiet Surface",
+        "description": "Recessed fills for the seal mark, diagnostics, hovered ghost buttons, and chips.",
+        "tonalRamp": [
+          "oklch(16% 0.001 128)",
+          "oklch(28% 0.003 128)",
+          "oklch(40% 0.004 128)",
+          "oklch(52% 0.004 128)",
+          "oklch(64% 0.004 128)",
+          "oklch(76% 0.003 128)",
+          "oklch(87% 0.002 128)",
+          "oklch(95% 0.001 128)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep Charcoal Ink",
+        "description": "Primary headings, lowercase wordmark, input text, and emphasized prose.",
+        "tonalRamp": [
+          "oklch(16% 0.002 179)",
+          "oklch(28% 0.004 179)",
+          "oklch(40% 0.006 179)",
+          "oklch(52% 0.006 179)",
+          "oklch(64% 0.006 179)",
+          "oklch(76% 0.005 179)",
+          "oklch(87% 0.003 179)",
+          "oklch(95% 0.001 179)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Graphite",
+        "description": "Mode status sentence, alert body, nav labels at rest, and diagnostic text.",
+        "tonalRamp": [
+          "oklch(16% 0.003 174)",
+          "oklch(28% 0.008 174)",
+          "oklch(40% 0.011 174)",
+          "oklch(52% 0.013 174)",
+          "oklch(64% 0.012 174)",
+          "oklch(76% 0.010 174)",
+          "oklch(87% 0.006 174)",
+          "oklch(95% 0.003 174)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "description": "Supporting descriptions, sidebar footer, and inactive status pills.",
+        "tonalRamp": [
+          "oklch(16% 0.003 174)",
+          "oklch(28% 0.008 174)",
+          "oklch(40% 0.011 174)",
+          "oklch(52% 0.012 174)",
+          "oklch(64% 0.012 174)",
+          "oklch(76% 0.009 174)",
+          "oklch(87% 0.006 174)",
+          "oklch(95% 0.002 174)"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint Slate",
+        "description": "Nav counts, placeholders, mono sub-labels, section asides, and footer legal text.",
+        "tonalRamp": [
+          "oklch(16% 0.003 164)",
+          "oklch(28% 0.009 164)",
+          "oklch(40% 0.013 164)",
+          "oklch(52% 0.014 164)",
+          "oklch(64% 0.014 164)",
+          "oklch(76% 0.011 164)",
+          "oklch(87% 0.007 164)",
+          "oklch(95% 0.003 164)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "description": "Primary 1px separators: rail edge, topbar, seal and section borders, stats strip, footer.",
+        "tonalRamp": [
+          "oklch(16% 0.002 146)",
+          "oklch(28% 0.004 146)",
+          "oklch(40% 0.006 146)",
+          "oklch(52% 0.007 146)",
+          "oklch(64% 0.007 146)",
+          "oklch(76% 0.005 146)",
+          "oklch(87% 0.003 146)",
+          "oklch(95% 0.001 146)"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Soft Divider",
+        "description": "Intra-surface row dividers, auto-protect row separator, inline code border, chip borders.",
+        "tonalRamp": [
+          "oklch(16% 0.002 132)",
+          "oklch(28% 0.005 132)",
+          "oklch(40% 0.007 132)",
+          "oklch(52% 0.007 132)",
+          "oklch(64% 0.007 132)",
+          "oklch(76% 0.006 132)",
+          "oklch(87% 0.004 132)",
+          "oklch(95% 0.001 132)"
+        ]
+      },
+      "control-stroke": {
+        "role": "neutral",
+        "displayName": "Control Stroke",
+        "description": "1px borders of text fields, ghost buttons, and the off-state switch track.",
+        "tonalRamp": [
+          "oklch(16% 0.003 145)",
+          "oklch(28% 0.007 145)",
+          "oklch(40% 0.009 145)",
+          "oklch(52% 0.010 145)",
+          "oklch(64% 0.010 145)",
+          "oklch(76% 0.008 145)",
+          "oklch(87% 0.005 145)",
+          "oklch(95% 0.002 145)"
+        ]
+      },
+      "control-stroke-strong": {
+        "role": "neutral",
+        "displayName": "Control Stroke Hover",
+        "description": "Darker border value for ghost buttons on hover.",
+        "tonalRamp": [
+          "oklch(16% 0.003 145)",
+          "oklch(28% 0.009 145)",
+          "oklch(40% 0.013 145)",
+          "oklch(52% 0.014 145)",
+          "oklch(64% 0.014 145)",
+          "oklch(76% 0.011 145)",
+          "oklch(87% 0.007 145)",
+          "oklch(95% 0.003 145)"
+        ]
+      },
+      "dot-idle": {
+        "role": "neutral",
+        "displayName": "Idle Indicator",
+        "description": "6px neutral status dots in the topbar, control pills, and activity rows.",
+        "tonalRamp": [
+          "oklch(16% 0.003 154)",
+          "oklch(28% 0.008 154)",
+          "oklch(40% 0.011 154)",
+          "oklch(52% 0.012 154)",
+          "oklch(64% 0.012 154)",
+          "oklch(76% 0.010 154)",
+          "oklch(87% 0.006 154)",
+          "oklch(95% 0.002 154)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Protection seal heading and onboarding step headings; lowercase wordmark at 17px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Module headings and their one-sentence intros."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Working-section headings, control names, settings labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Status sentences, explanatory notes, inputs, and list rows."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sidebar module labels, subtitles, section asides, and kind tags."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Domains, paths, ports, counts, entitlements, diagnostics, and cooldown seconds; tabular-nums."
+      }
+    },
+    "shadows": [
+      {
+        "name": "active-nav-lift",
+        "value": "0 1px 2px rgba(23,27,26,0.04)",
+        "purpose": "Barely-there lift on the selected sidebar module alongside its white fill and hairline border."
+      },
+      {
+        "name": "switch-thumb",
+        "value": "0 1px 3px rgba(23,27,26,0.22), 0 0 0 0.5px rgba(23,27,26,0.06)",
+        "purpose": "Physical, weighted knob on the single Protection switch."
+      },
+      {
+        "name": "popover",
+        "value": "0 10px 28px rgba(23,27,26,0.10)",
+        "purpose": "Short-lived installed-app match list; the only floating menu shadow."
+      },
+      {
+        "name": "modal",
+        "value": "0 24px 64px rgba(23,27,26,0.18)",
+        "purpose": "Onboarding dialog over a rgba(23,27,26,0.42) backdrop; the single true modal elevation."
+      },
+      {
+        "name": "focus-ring-input",
+        "value": "0 0 0 3px rgba(14,115,85,0.12)",
+        "purpose": "Pine-tinted focus ring on text inputs via :focus-within."
+      }
+    ],
+    "motion": [
+      {
+        "name": "spring",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Primary easing for the 280ms switch thumb travel and 180ms checkmark reveal."
+      },
+      {
+        "name": "switch-thumb",
+        "value": "transform 280ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Weighted travel of the Protection switch knob."
+      },
+      {
+        "name": "state-color",
+        "value": "background-color 140ms ease, border-color 140ms ease",
+        "purpose": "Hover and state transitions on buttons, nav items, inputs, and links."
+      },
+      {
+        "name": "switch-track",
+        "value": "background-color 220ms ease, border-color 220ms ease",
+        "purpose": "Pine fill transition on the Protection switch and seal border."
+      },
+      {
+        "name": "panel-in",
+        "value": "opacity 180ms ease",
+        "purpose": "Fade-in when switching module tabs; no positional animation."
+      },
+      {
+        "name": "press",
+        "value": "transform 100ms ease-out scale(0.98)",
+        "purpose": "Tactile button press feedback."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "620px",
+        "purpose": "Seal stacks, forms and two-column grids collapse to one column, topbar note hidden."
+      },
+      {
+        "name": "md",
+        "value": "900px",
+        "purpose": "Sidebar converts to a horizontal rail with a 4-column nav grid; content padding shrinks to 24px."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pine-filled action for adding sites, choosing folders, checking paths, and recovery.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Block site</button>",
+      "css": ".ds-btn-primary { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 40px; padding: 0 16px; border: 1px solid var(--pine, #0e7355); border-radius: var(--radius-sm, 9px); background: var(--pine, #0e7355); color: #ffffff; font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 13.5px; font-weight: 600; letter-spacing: -0.01em; cursor: pointer; white-space: nowrap; transition: background-color 140ms ease, border-color 140ms ease, transform 100ms ease-out; }\n.ds-btn-primary:hover { background: var(--pine-hover, #0b5c44); border-color: var(--pine-hover, #0b5c44); }\n.ds-btn-primary:focus-visible { outline: 2px solid var(--pine, #0e7355); outline-offset: 2px; }\n.ds-btn-primary:active { transform: scale(0.98); }\n.ds-btn-primary:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Quiet bordered secondary action for details, dismissal, clear, and approval choices.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">View details</button>",
+      "css": ".ds-btn-ghost { appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 32px; padding: 0 12px; border: 1px solid #cfd5cf; border-radius: var(--radius-sm, 9px); background: var(--surface, #ffffff); color: var(--ink-2, #3f4845); font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 12.5px; font-weight: 600; letter-spacing: -0.01em; cursor: pointer; white-space: nowrap; transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 100ms ease-out; }\n.ds-btn-ghost:hover { background: var(--surface-quiet, #fafbf9); color: var(--ink, #171b1a); border-color: #b9c1b9; }\n.ds-btn-ghost:focus-visible { outline: 2px solid var(--pine, #0e7355); outline-offset: 2px; }\n.ds-btn-ghost:active { transform: scale(0.98); }\n.ds-btn-ghost:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }"
+    },
+    {
+      "name": "Protection Switch",
+      "kind": "custom",
+      "refersTo": "protection-switch",
+      "description": "The single physical control that governs every enforcement layer; also used at 40x23px for auto-protect.",
+      "html": "<label class=\"ds-switch\" aria-label=\"Protection Mode\"><input type=\"checkbox\" checked /><span class=\"ds-slider\"></span></label>",
+      "css": ".ds-switch { position: relative; display: inline-block; width: 52px; height: 30px; flex: none; }\n.ds-switch input { opacity: 0; width: 0; height: 0; position: absolute; }\n.ds-slider { position: absolute; inset: 0; border-radius: 999px; background: #cfd5cf; border: 1px solid #bfc6bf; cursor: pointer; transition: background-color 220ms ease, border-color 220ms ease; }\n.ds-slider::before { content: \"\"; position: absolute; width: 24px; height: 24px; left: 2px; top: 2px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(23,27,26,0.22), 0 0 0 0.5px rgba(23,27,26,0.06); transition: transform 280ms var(--spring, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-switch input:checked + .ds-slider { background: var(--pine, #0e7355); border-color: var(--pine, #0e7355); }\n.ds-switch input:checked + .ds-slider::before { transform: translateX(22px); }\n.ds-switch:active .ds-slider::before { transform: scale(1.06); }\n.ds-switch input:checked:active + .ds-slider::before { transform: translateX(22px) scale(1.06); }\n.ds-switch input:disabled + .ds-slider { opacity: 0.5; cursor: not-allowed; }\n.ds-switch input:focus-visible + .ds-slider { outline: 2px solid var(--pine, #0e7355); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Bordered search or path entry with a leading inline icon and pine focus ring.",
+      "html": "<label class=\"ds-input-wrap\"><svg class=\"ds-input-icon\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"6.5\" stroke=\"currentColor\" stroke-width=\"1.7\"/><path d=\"M16 16l4 4\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg><input type=\"text\" placeholder=\"bank.com, mail.google.com\" aria-label=\"Domain to block\" /></label>",
+      "css": ".ds-input-wrap { display: flex; align-items: center; gap: 9px; min-width: 0; height: 40px; padding: 0 12px; background: var(--surface, #ffffff); border: 1px solid #cfd5cf; border-radius: var(--radius-sm, 9px); transition: border-color 140ms ease, box-shadow 140ms ease; }\n.ds-input-wrap:focus-within { border-color: var(--pine, #0e7355); box-shadow: 0 0 0 3px rgba(14,115,85,0.12); }\n.ds-input-icon { width: 16px; height: 16px; flex: none; color: var(--faint, #66706b); }\n.ds-input-wrap input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; color: var(--ink, #171b1a); font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 13.5px; caret-color: var(--pine, #0e7355); }\n.ds-input-wrap input::placeholder { color: var(--faint, #66706b); opacity: 1; }"
+    },
+    {
+      "name": "Sidebar Navigation Item",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "One of four persistent module tabs in the parchment rail, with icon, subtitle, and mono count.",
+      "html": "<button class=\"ds-nav-item active\" type=\"button\" role=\"tab\" aria-selected=\"true\"><span class=\"ds-nav-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"12\" r=\"7.5\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M3.5 12h17M12 3.5a14 14 0 010 17M12 3.5a14 14 0 000 17\" stroke=\"currentColor\" stroke-width=\"1.25\"/></svg></span><span class=\"ds-nav-text\"><span class=\"ds-nav-label\">Network &amp; Domain</span><span class=\"ds-nav-sub\">DNS &amp; transport</span></span><span class=\"ds-nav-count\">3</span></button>",
+      "css": ".ds-nav-item { appearance: none; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 10px; border: 1px solid transparent; border-radius: var(--radius-sm, 9px); background: transparent; color: var(--ink-2, #3f4845); font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); text-align: left; cursor: pointer; transition: background-color 140ms ease, border-color 140ms ease; }\n.ds-nav-item:hover { background: rgba(255,255,255,0.55); }\n.ds-nav-item:active { background: rgba(255,255,255,0.85); }\n.ds-nav-item:focus-visible { outline: 2px solid var(--pine, #0e7355); outline-offset: 2px; }\n.ds-nav-item.active { background: var(--surface, #ffffff); border-color: var(--line, #dfe3df); color: var(--ink, #171b1a); box-shadow: 0 1px 2px rgba(23,27,26,0.04); }\n.ds-nav-icon { width: 28px; height: 28px; flex: none; border-radius: 7px; display: grid; place-items: center; color: var(--muted, #5d6663); background: rgba(23,27,26,0.04); }\n.ds-nav-icon svg { width: 16px; height: 16px; display: block; }\n.ds-nav-item.active .ds-nav-icon { color: var(--pine, #0e7355); background: var(--pine-tint, #eaf4ef); }\n.ds-nav-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }\n.ds-nav-label { font-size: 13px; font-weight: 600; letter-spacing: -0.012em; line-height: 1.25; }\n.ds-nav-sub { font-size: 12px; color: var(--muted, #5d6663); line-height: 1.25; }\n.ds-nav-count { flex: none; font-family: var(--mono, ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, monospace); font-size: 12px; font-variant-numeric: tabular-nums; color: var(--faint, #66706b); }\n.ds-nav-item.active .ds-nav-count { color: var(--pine, #0e7355); }"
+    },
+    {
+      "name": "Protection Seal",
+      "kind": "custom",
+      "refersTo": "protection-seal",
+      "description": "Permanent top-of-pane status panel pairing the status sentence with the Protection switch.",
+      "html": "<section class=\"ds-seal on\" aria-label=\"Protection Mode\"><div class=\"ds-seal-top\"><div class=\"ds-seal-main\"><div class=\"ds-seal-title-row\"><span class=\"ds-seal-mark\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3.5l8 2.6v5.4c0 4.4-3 8.1-8 9.7-5-1.6-8-5.3-8-9.7V6.1l8-2.6z\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/></svg></span><h1 class=\"ds-seal-title\">Protection</h1><span class=\"ds-live-badge\">Active</span></div><p class=\"ds-seal-hint\">Websites, apps, and file access are blocked until you unlock with biometrics.</p></div><label class=\"ds-switch\" aria-label=\"Protection Mode\"><input type=\"checkbox\" checked /><span class=\"ds-slider\"></span></label></div></section>",
+      "css": ".ds-seal { display: flex; flex-direction: column; background: var(--surface, #ffffff); border: 1px solid var(--line, #dfe3df); border-radius: var(--radius, 14px); transition: border-color 220ms ease; }\n.ds-seal.on { border-color: var(--pine-line, #c5ded3); }\n.ds-seal-top { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 22px 24px; }\n.ds-seal-main { min-width: 0; flex: 1; }\n.ds-seal-title-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }\n.ds-seal-mark { width: 38px; height: 38px; flex: none; border-radius: 10px; background: var(--surface-quiet, #fafbf9); border: 1px solid var(--line, #dfe3df); display: grid; place-items: center; color: var(--muted, #5d6663); transition: background-color 220ms ease, border-color 220ms ease; }\n.ds-seal-mark svg { width: 22px; height: 22px; display: block; }\n.ds-seal.on .ds-seal-mark { background: var(--pine-tint, #eaf4ef); border-color: var(--pine-line, #c5ded3); color: var(--pine, #0e7355); }\n.ds-seal-title { margin: 0; font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 22px; font-weight: 700; letter-spacing: -0.028em; line-height: 1.15; color: var(--ink, #171b1a); }\n.ds-live-badge { display: inline-flex; align-items: center; gap: 5px; font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 12px; font-weight: 600; letter-spacing: -0.005em; color: var(--pine, #0e7355); }\n.ds-live-badge::before { content: \"\"; width: 6px; height: 6px; border-radius: 50%; background: var(--pine, #0e7355); }\n.ds-seal-hint { margin: 0; font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 13.5px; line-height: 1.55; color: var(--ink-2, #3f4845); max-width: 68ch; }\n.ds-switch { position: relative; display: inline-block; width: 52px; height: 30px; flex: none; }\n.ds-switch input { opacity: 0; width: 0; height: 0; position: absolute; }\n.ds-slider { position: absolute; inset: 0; border-radius: 999px; background: #cfd5cf; border: 1px solid #bfc6bf; cursor: pointer; transition: background-color 220ms ease, border-color 220ms ease; }\n.ds-slider::before { content: \"\"; position: absolute; width: 24px; height: 24px; left: 2px; top: 2px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(23,27,26,0.22), 0 0 0 0.5px rgba(23,27,26,0.06); transition: transform 280ms var(--spring, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-switch input:checked + .ds-slider { background: var(--pine, #0e7355); border-color: var(--pine, #0e7355); }\n.ds-switch input:checked + .ds-slider::before { transform: translateX(22px); }\n.ds-switch:active .ds-slider::before { transform: scale(1.06); }\n.ds-switch input:checked:active + .ds-slider::before { transform: translateX(22px) scale(1.06); }\n.ds-switch input:disabled + .ds-slider { opacity: 0.5; cursor: not-allowed; }\n.ds-switch input:focus-visible + .ds-slider { outline: 2px solid var(--pine, #0e7355); outline-offset: 2px; }"
+    },
+    {
+      "name": "Working Section",
+      "kind": "card",
+      "refersTo": "section-card",
+      "description": "Flat white 14px-bordered module section containing rows and status pills, never nested in another card.",
+      "html": "<section class=\"ds-section\"><div class=\"ds-section-head\"><h3 class=\"ds-section-title\">Transport &amp; category controls</h3><span class=\"ds-section-aside\">Protection-gated</span></div><div class=\"ds-control-row\"><div class=\"ds-control-text\"><strong>SSH / SCC / SFTP</strong><span>Outbound port 22 blocked at the OS firewall.</span></div><span class=\"ds-control-pill on\">On when protected</span></div></section>",
+      "css": ".ds-section { background: var(--surface, #ffffff); border: 1px solid var(--line, #dfe3df); border-radius: var(--radius, 14px); padding: 20px 22px; font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); }\n.ds-section-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }\n.ds-section-title { margin: 0; font-size: 15px; font-weight: 650; letter-spacing: -0.015em; color: var(--ink, #171b1a); }\n.ds-section-aside { font-size: 12px; color: var(--faint, #66706b); white-space: nowrap; }\n.ds-control-row { display: flex; align-items: center; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line-soft, #ecefea); }\n.ds-control-row:last-child { border-bottom: none; }\n.ds-control-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }\n.ds-control-text strong { font-size: 13.5px; font-weight: 600; color: var(--ink, #171b1a); letter-spacing: -0.012em; }\n.ds-control-text span { font-size: 12.5px; color: var(--muted, #5d6663); line-height: 1.5; }\n.ds-control-pill { flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted, #5d6663); white-space: nowrap; }\n.ds-control-pill::before { content: \"\"; width: 6px; height: 6px; border-radius: 50%; background: var(--dot-idle, #aab2ac); }\n.ds-control-pill.on { color: var(--pine, #0e7355); }\n.ds-control-pill.on::before { background: var(--pine, #0e7355); }\n.ds-control-pill.warn { color: var(--amber, #8a5600); }\n.ds-control-pill.warn::before { background: var(--amber, #8a5600); }\n.ds-control-pill.off { color: var(--crimson, #b42318); }\n.ds-control-pill.off::before { background: var(--crimson, #b42318); }"
+    },
+    {
+      "name": "Exclusion Chip",
+      "kind": "chip",
+      "refersTo": "exclusion-chip",
+      "description": "Mono token for non-overridable path, extension, and browser-store exclusions, tinted by category.",
+      "html": "<span class=\"ds-exclusion-chip\">.env</span> <span class=\"ds-exclusion-chip ds-exclusion-chip--dir\">.ssh/*</span> <span class=\"ds-exclusion-chip ds-exclusion-chip--ext\">*.pem</span>",
+      "css": ".ds-exclusion-chip { display: inline-block; font-family: var(--mono, ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, monospace); font-size: 12px; line-height: 1.5; color: var(--ink-2, #3f4845); padding: 2px 6px; border-radius: 5px; background: var(--surface-quiet, #fafbf9); border: 1px solid var(--line-soft, #ecefea); }\n.ds-exclusion-chip--dir { color: var(--amber, #8a5600); background: var(--amber-tint, #fdf7e8); border-color: var(--amber-line, #ead8b2); }\n.ds-exclusion-chip--ext { color: var(--pine, #0e7355); background: var(--pine-tint, #eaf4ef); border-color: var(--pine-line, #c5ded3); }\n.ds-exclusion-chip--browser { color: var(--muted, #5d6663); }"
+    },
+    {
+      "name": "Degraded Alert",
+      "kind": "custom",
+      "refersTo": "alert-card-warn",
+      "description": "Amber-tinted fail-closed banner naming why enforcement cannot be verified.",
+      "html": "<div class=\"ds-alert--warn\" role=\"alert\"><span class=\"ds-alert-icon\" aria-hidden=\"true\"><svg class=\"ds-alert-svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3.5l8 2.6v5.4c0 4.4-3 8.1-8 9.7-5-1.6-8-5.3-8-9.7V6.1l8-2.6z\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M12 8.2v4.6\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"15.8\" r=\"0.7\" fill=\"currentColor\"/></svg></span><div class=\"ds-alert-body\"><strong>Protection is degraded.</strong><span>Auren's background service isn't responding, so it can't verify that blocked sites are unreachable. Auren is failing closed.</span></div></div>",
+      "css": ".ds-alert--warn { display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; border: 1px solid var(--amber-line, #ead8b2); border-radius: 12px; background: var(--amber-tint, #fdf7e8); font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif); font-size: 13px; line-height: 1.55; color: var(--ink-2, #3f4845); }\n.ds-alert-icon { width: 22px; height: 22px; flex: none; color: var(--amber, #8a5600); margin-top: 1px; }\n.ds-alert-svg { width: 19px; height: 19px; display: block; }\n.ds-alert-body { flex: 1; min-width: 0; }\n.ds-alert-body strong { display: block; color: var(--ink, #171b1a); font-weight: 650; letter-spacing: -0.012em; margin-bottom: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sealed Instrument",
+    "overview": "Auren reads like a calibrated desktop instrument rather than a security dashboard. Its warm paper ground, white working surfaces, and fine 1px rules create a calm, native macOS/Windows settings pane where the single permanent Protection control owns the window and four quiet modules sit beneath it. Nothing glows, floats, or pulses for attention; status is stated in plain language and confirmed by a restrained pine signal.\n\nDensity is utilitarian and readable: 14px system UI text on a 1.5 line-height, comfortable 20–24px surface padding, generous 16px spacing between working sections, and tabular mono for everything precise (domains, paths, ports, cooldown seconds). The visual language deliberately refuses the hacker-dashboard vocabulary of ambient orbs, noise textures, glass cards, glows, badge soup, and card-on-card nesting. Shadows are almost absent; hierarchy comes from tonal steps between paper, rail, and white, plus hairline separators.",
+    "keyCharacteristics": [
+      "One deep pine signal (`#0e7355`) carries every affirmative action and active-protection state; amber and crimson are reserved strictly for degraded and blocked conditions.",
+      "Flat 1px-bordered working surfaces on a warm off-white ground, with zero gradients and zero decorative blur.",
+      "Platform system UI font paired with tabular system mono for technical values, no custom or web fonts.",
+      "A persistent Protection seal above the module tabs, with a physically weighted switch as the primary control of the app.",
+      "Soft, native radii (14px surfaces, 9px controls, 999px switches), crisp icon strokes, and motion limited to short, springy state transitions."
+    ],
+    "rules": [
+      {
+        "name": "The Single Signal Rule",
+        "body": "Deep pine is the only color used for action, navigation emphasis, and \"protection holds.\" Amber and crimson are evidence, never ornament: amber only for degraded, crimson only for blocked or denied.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Pairing Rule",
+        "body": "Status colors never fill a large panel at full saturation. Every status surface pairs a soft tint background with its own hairline border and a saturated text/icon color, so a degraded or blocked state reads as a calm annotation rather than an alarm.",
+        "section": "colors"
+      },
+      {
+        "name": "The System Voice Rule",
+        "body": "Never load a web or display font. The platform UI stack is the entire voice, and mono is restricted to machine-readable values and counts — never prose or headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tight Tracking Rule",
+        "body": "Headings and bold labels tighten by `-0.012em` to `-0.03em`; body and mono copy stay untightened and full-width readable.",
+        "section": "typography"
+      },
+      {
+        "name": "The Permanent Seal Rule",
+        "body": "Protection status and its switch stay above the module content on every tab. Module sections are flat peers below it, never nested inside the seal or inside each other.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Use a 1px border or a tonal step before reaching for a shadow. No glows, no colored shadows, no ambient elevation on resting cards.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Soft Instrument Rule",
+        "body": "Every rectangle is gently curved (5px–16px), every indicator is circular, and no surface nests a second bordered card inside it.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do start every screen from the Protection seal and its single pine switch, with module content below as flat 14px-bordered white sections separated by 16px.",
+      "Do use 1px hairlines (`#dfe3df`, `#ecefea`) and tonal steps (`#f6f7f4` → `#eff1ed` → `#ffffff`) to establish hierarchy before considering a shadow.",
+      "Do pair every status color as a triad of saturated text, soft tint background, and matching hairline border.",
+      "Do keep tabular system mono on domains, paths, ports, counts, and diagnostics, with global `:focus-visible` set to `2px solid #0e7355` at `2px` offset.",
+      "Do keep motion short (140–280ms), springy on the switch thumb (`cubic-bezier(0.22, 1, 0.36, 1)`), and honor `prefers-reduced-motion`, `prefers-contrast`, and `prefers-reduced-transparency`."
+    ],
+    "donts": [
+      "Don't add ambient orbs, noise, gradients, glass cards, glows, colored shadows, or badge soup — this is a sealed instrument, not a hacker dashboard.",
+      "Don't nest bordered cards inside cards; place rows, notes, and strips directly inside a single `.section` or `.seal`.",
+      "Don't use amber or crimson as decorative accents or for primary actions; they mean degraded and blocked, respectively.",
+      "Don't introduce a display or web font, or use mono for explanatory prose.",
+      "Don't turn alerts or status signals into permanent ambient animation; state changes are quiet and immediate."
+    ]
+  }
+}

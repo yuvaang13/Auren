@@ -544,6 +544,7 @@ async function init() {
   // ensure nested defaults
   state.fsGuard = state.fsGuard || { mounts: [] };
   state.sandbox = state.sandbox || { profile: {}, events: [] };
+  document.body.classList.toggle('is-mac', state.platform === 'darwin');
 
   render();
   initTabs();

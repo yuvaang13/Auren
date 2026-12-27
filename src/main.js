@@ -1288,7 +1288,7 @@ function createWindow() {
     title: 'auren',
     icon: ICON_PATH,
     titleBarStyle: 'hiddenInset',
-    backgroundColor: '#0a0d12',
+    backgroundColor: '#f6f7f4',
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
       contextIsolation: true,
