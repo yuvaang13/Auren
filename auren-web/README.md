@@ -5,6 +5,7 @@ Public marketing site for **Auren** — the last-mile guardrail for AI agents.
 - **Stack:** pure static HTML + CSS + JS. No frameworks, no build step, no external fonts. Matches the desktop app's light-instrument design language (paper ground, hairline rules, deep pine signal, system typography).
 - **Files:** `index.html` (copy + structure), `styles.css` (theme), `script.js` (menu, scrollspy, OS-aware download highlight, live gate simulator, download guidance).
 - **Vercel:** lives in the `auren-web` root directory of the `yuvaang13/Auren` repository and deploys to `aurenfr.vercel.app`.
+- **Analytics:** Vercel Web Analytics is enabled on the `auren` project; `index.html` loads the plain-HTML tracking script (`https://cdn.vercel-insights.com/v1/script.js`), the static equivalent of `@vercel/analytics`'s `<Analytics/>` component.
 
 ## Preview
 
